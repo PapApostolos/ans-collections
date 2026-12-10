@@ -1,1 +1,7 @@
 ---
+- src: RedHatGov.kvm_vm
+
+- src: RedHatOfficial.rhel8_cis_workstation_l1
+
+...
+
